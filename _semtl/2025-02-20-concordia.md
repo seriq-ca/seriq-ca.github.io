@@ -31,7 +31,7 @@ This edition of SEMTL will consist of presentations from recently-hired faculty 
 * 11:30 - 12:00:
   * [\[Pierre Jaquet\]](https://jacquetpi.github.io/) - Post-Doctoral Researcher at École de Technologie Supérieure (ÉTS)
 * 12:00 - 12:30:
-  * [\[Bentley Oakes\]](https://bentleyjoakes.github.io/) - Assistant Professor at Polytechnique Montréal
+  * [\[Bentley Oakes\]](https://bentleyoakes.com/) - Assistant Professor at Polytechnique Montréal
 
 ### Localisation
 
