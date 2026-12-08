@@ -12,7 +12,7 @@ permalink: /a-propos/
     <p class="lede">
       SERIQ est un centre interuniversitaire de recherche en génie logiciel,
       soutenu par quatre établissements partenaires au Québec. Il prend la suite
-      des rencontres SEMTL, tenues à Montréal depuis le début des années 2010.
+      de rencontres de recherche en génie logiciel tenues à Montréal depuis 2007.
     </p>
   </div>
 </div>
@@ -73,6 +73,7 @@ permalink: /a-propos/
 <section class="band band--paper">
   <div class="wrap">
     {%- include executive.html -%}
+    {%- include regular-members.html -%}
   </div>
 </section>
 
@@ -172,10 +173,14 @@ permalink: /a-propos/
   <div class="wrap">
     <h2>Des rencontres SEMTL au centre SERIQ</h2>
     <p>
-      SEMTL <i lang="en">(Software Engineering at Montreal)</i> réunit depuis le
-      début des années 2010 la communauté montréalaise de recherche en génie logiciel. Le
-      registre en ligne commence en 2019&nbsp;: sept rencontres cette année-là, puis
-      deux au début de 2020, avant que la pandémie ne les interrompe.
+      SERIQ s'appuie sur 19 ans de rencontres de la communauté montréalaise de
+      recherche en génie logiciel. Les rencontres MoSART ont commencé en 2007, au
+      rythme de deux par année. MOSSER
+      <i lang="en">(Montreal Symposium on Software Engineering Research)</i> a suivi
+      en 2017, puis est devenu SE@MTL, aujourd'hui écrit SEMTL
+      <i lang="en">(Software Engineering at Montreal)</i>, en 2019. SEMTL a tenu
+      32 rencontres de mai 2019 à juin 2026, avec une pause entre le début de 2020 et
+      août 2022 en raison de la pandémie.
     </p>
     <p>
       Les rencontres reprennent en août 2022, organisées par
@@ -191,7 +196,7 @@ permalink: /a-propos/
       <a href="{{ '/semtl/2024-09-27-models/' | relative_url }}">MODELS 2024</a>.
     </p>
     <p>
-      En octobre 2026, SEMTL devient SERIQ. La série de rencontres se poursuit. Le
+      En octobre 2026, SEMTL est devenu SERIQ. La série de rencontres se poursuit. Le
       centre s'étend à l'ensemble du Québec et structure la recherche autour des
       quatre axes ci-dessus.
     </p>

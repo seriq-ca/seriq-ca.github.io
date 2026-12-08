@@ -31,6 +31,7 @@ institutions:
   poly: Polytechnique Montréal
   mcgill: McGill University
   ets: École de technologie supérieure
+  concordia: Concordia University
 
 faculties:
   udem-fas:   Faculty of Arts and Science
@@ -51,8 +52,10 @@ about:
     # keep their name so the change is one string in each language.
     heading: Steering committee
     intro: >-
-      The committee is chaired by the Centre's director and brings together the
-      co-leaders of the research axes.
+      The committee is elected by the regular members and chaired by the director.
+      It proposes the Centre's annual directions and programme, reviews membership
+      applications, and oversees the Centre's operation and development.
+  regular_heading: Regular members
 
 people:
   lede: >-

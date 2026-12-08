@@ -1,0 +1,14 @@
+{%- comment %}
+  Regular members, as a plain list. Names live in _data/regular_members.yml; the
+  homepage and institution come from _data/members.yml.
+{% endcomment -%}
+{%- assign t = site.data.i18n[page.lang] %}
+<h2>{{ t.about.regular_heading }}</h2>
+<ul>
+  {%- for n in site.data.regular_members %}
+  {%- assign m = site.data.members | where: "name", n | first -%}
+  {%- if m %}
+  <li>{% if m.url %}<a href="{{ m.url }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %} ({{ t.institutions[m.institution] }})</li>
+  {%- endif %}
+  {%- endfor %}
+</ul>

@@ -11,8 +11,8 @@ permalink: /en/about/
     <h1>About</h1>
     <p class="lede">
       SERIQ is an inter-university research centre in software engineering,
-      supported by four partner institutions in Québec. It continues the SEMTL
-      meetings, held in Montréal since the early 2010s.
+      supported by four partner institutions in Québec. It continues a
+      series of software engineering research meetings held in Montréal since 2007.
     </p>
   </div>
 </div>
@@ -71,6 +71,7 @@ permalink: /en/about/
 <section class="band band--paper">
   <div class="wrap">
     {%- include executive.html -%}
+    {%- include regular-members.html -%}
   </div>
 </section>
 
@@ -170,10 +171,12 @@ permalink: /en/about/
   <div class="wrap">
     <h2>From SEMTL meetings to the SERIQ centre</h2>
     <p>
-      SEMTL (Software Engineering at Montreal) has brought together Montréal's
-      software engineering research community since the early 2010s. The online
-      record begins in 2019: seven meetings that year, then two in early 2020,
-      before the pandemic interrupted them.
+      SERIQ builds on 19 years of meetings in Montréal's software engineering
+      research community. The MoSART meetings began in 2007 and were held twice a
+      year. MOSSER (Montreal Symposium on Software Engineering Research) followed in
+      2017, and became SE@MTL, now written SEMTL (Software Engineering at Montreal),
+      in 2019. SEMTL held 32 meetings from May 2019 to June 2026, with a pause
+      between early 2020 and August 2022 because of the pandemic.
     </p>
     <p>
       Meetings resumed in August 2022, organised by
@@ -189,7 +192,7 @@ permalink: /en/about/
       <a href="{{ '/semtl/2024-09-27-models/' | relative_url }}">MODELS 2024</a>.
     </p>
     <p>
-      In October 2026, SEMTL becomes SERIQ. The meeting series continues. The centre
+      In October 2026, SEMTL became SERIQ. The meeting series continues. The centre
       extends across Québec and organises its research around the four axes above.
     </p>
   </div>

@@ -25,7 +25,7 @@ description: "SERIQ is an inter-university software engineering research centre 
     <p>
       SERIQ is an inter-university research centre continuing the work of the
       <a href="https://semtl.github.io/">SEMTL</a> (Software Engineering at
-      Montreal) network and its more than ten years of activity. SEMTL structured
+      Montreal) network and the 19 years of meetings behind it. SEMTL structured
       software engineering research in Montréal. The Centre now extends that work
       across Québec.
     </p>

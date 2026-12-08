@@ -27,7 +27,7 @@ description: "SERIQ est un centre interuniversitaire de recherche en génie logi
       numérique (SERIQ) s'inscrit dans la continuité du réseau
       <a href="https://semtl.github.io/">SEMTL</a>
       <i lang="en">(Software Engineering at Montreal)</i>
-      et de ses plus de dix années d'activité. SEMTL a structuré la recherche en
+      et des 19 ans de rencontres qui y ont mené. SEMTL a structuré la recherche en
       génie logiciel à Montréal. Le Centre étend maintenant ce travail à
       l'ensemble du Québec.
     </p>

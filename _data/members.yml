@@ -34,6 +34,10 @@
   url: https://michalis.famelis.info/
   axes: [design, human]
 
+- name: Guo, Jin
+  institution: mcgill
+  url: https://www.cs.mcgill.ca/~jguo/
+
 - name: Marsso, Lina
   institution: poly
   photo: marsso.png
@@ -73,6 +77,10 @@
   photo: syriani.jpg
   url: https://www.iro.umontreal.ca/~syriani/
   axes: [design]
+
+- name: Tan, Shin Hwei
+  institution: concordia
+  url: https://www.shinhwei.com/
 
 - name: Wei, Lili
   institution: mcgill
